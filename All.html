@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untukmu All, Sebelum 2026 Berakhir ✨💖</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Fredoka, Quicksand, Caveat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'blush': '#FFE4EC',
+                        'peach': '#FFF0E5',
+                        'cream': '#FFFDF9',
+                        'berry': '#F472B6',
+                        'berry-dark': '#EC4899',
+                        'plum': '#4A2C3B',
+                        'plum-light': '#7D5A6B',
+                    },
+                    fontFamily: {
+                        'fredoka': ['"Fredoka"', 'sans-serif'],
+                        'quicksand': ['"Quicksand"', 'sans-serif'],
+                        'caveat': ['"Caveat"', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* ==========================================
+           BASE & BACKGROUND THEME
+        ========================================== */
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            color: #4A2C3B;
+            background: linear-gradient(135deg, #FFFDF9 0%, #FFE4EC 50%, #FFF0E5 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            overflow-x: hidden;
+            transition: background 0.9s cubic-bezier(0.4, 0, 0.2, 1), color 0.6s ease;
+        }
+
+        /* Pastel Twilight Sky for Page 4 */
+        body.night-mode {
+            background: linear-gradient(180deg, #1E132F 0%, #311C4A 52%, #4A2545 100%);
+            color: #FFFDF9;
+        }
+
+        /* Subtle polka dot overlay on light pages */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: radial-gradient(rgba(244, 114, 182, 0.16) 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+            pointer-events: none;
+            z-index: 0;
+            transition: opacity 0.8s ease;
+        }
+        body.night-mode::before {
+            opacity: 0;
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: rgba(255, 253, 249, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 2px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 20px 45px -12px rgba(244, 114, 182, 0.22), 0 8px 20px -8px rgba(74, 44, 59, 0.08);
+        }
+
+        .glass-card-night {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1.5px solid rgba(255, 255, 255, 0.24);
+            box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.45);
+        }
+
+        /* ==========================================
+           FLOATING & STAGGER ANIMATIONS
+        ========================================== */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-16px) rotate(8deg); }
+        }
+        @keyframes floatReverse {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(14px) rotate(-8deg); }
+        }
+        @keyframes wiggleCute {
+            0%, 100% { transform: translateY(0) rotate(-3deg); }
+            50% { transform: translateY(-8px) rotate(4deg); }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes shimmerSweep {
+            0% { transform: translateX(-120%) skewX(-20deg); }
+            100% { transform: translateX(220%) skewX(-20deg); }
+        }
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.25; transform: scale(0.8); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        @keyframes popGlow {
+            0% { opacity: 0; transform: scale(0.85); }
+            60% { opacity: 1; transform: scale(1.04); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .animate-float-slow { animation: floatSlow 6s ease-in-out infinite; }
+        .animate-float-reverse { animation: floatReverse 7s ease-in-out infinite; }
+        .animate-wiggle { animation: wiggleCute 2.6s ease-in-out infinite; }
+
+        /* Staggered entry on Page 1 */
+        .page-section.active .stagger-1 { animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both; }
+        .page-section.active .stagger-2 { animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both; }
+        .page-section.active .stagger-3 { animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.23s both; }
+        .page-section.active .stagger-4 { animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both; }
+        .page-section.active .stagger-5 { animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.41s both; }
+
+        .btn-shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+            animation: shimmerSweep 2.8s infinite;
+        }
+
+        /* ==========================================
+           PAGE TRANSITIONS (WIZARD)
+        ========================================== */
+        .page-section {
+            display: none;
+            opacity: 0;
+            transform: translateY(16px);
+        }
+        .page-section.active {
+            display: block;
+            animation: pageSlideIn 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes pageSlideIn {
+            from { opacity: 0; transform: translateY(18px) scale(0.985); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* ==========================================
+           PAGE 2: POLAROID STACK
+        ========================================== */
+        .stack-stage {
+            position: relative;
+            width: 100%;
+            max-width: 310px;
+            height: 390px;
+            margin: 0 auto;
+        }
+        .stack-card {
+            position: absolute;
+            inset: 0;
+            background: #FFFFFF;
+            border-radius: 1.5rem;
+            padding: 14px 14px 20px 14px;
+            border: 1.5px solid #FFE4EC;
+            box-shadow: 0 16px 32px -10px rgba(74, 44, 59, 0.16);
+            transition: transform 0.5s cubic-bezier(0.34, 1.45, 0.64, 1), opacity 0.4s ease;
+            user-select: none;
+        }
+        .stack-card.fly-out {
+            transform: translateX(125%) rotate(20deg) scale(0.9) !important;
+            opacity: 0 !important;
+            pointer-events: none;
+        }
+        .washi-tape {
+            background: rgba(255, 212, 227, 0.85);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        /* ==========================================
+           PAGE 3: 3D INTERACTIVE ENVELOPE
+        ========================================== */
+        .envelope-scene {
+            perspective: 900px;
+            width: 280px;
+            height: 190px;
+            margin: 0 auto;
+            position: relative;
+        }
+        @media (min-width: 640px) {
+            .envelope-scene {
+                width: 340px;
+                height: 220px;
+            }
+        }
+        .envelope-body {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background: #FFC8DC;
+            border-radius: 1.25rem;
+            box-shadow: 0 18px 36px -10px rgba(244, 114, 182, 0.38);
+            border: 2px solid #FFFFFF;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .envelope-body:hover {
+            transform: translateY(-4px);
+        }
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 55%;
+            background: #F9A8D4;
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+            transform-origin: top center;
+            transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 20;
+            border-radius: 1.1rem 1.1rem 0 0;
+        }
+        .envelope-open .envelope-flap {
+            transform: rotateX(180deg);
+            z-index: 1;
+        }
+        .envelope-front-pocket {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(255, 228, 236, 0.25) 0%, #FFE4EC 55%, #FFD4E3 100%);
+            clip-path: polygon(0 38%, 50% 72%, 100% 38%, 100% 100%, 0 100%);
+            border-radius: 0 0 1.1rem 1.1rem;
+            z-index: 15;
+            pointer-events: none;
+        }
+
+        /* Lined Cream Paper for Letter */
+        .lined-paper {
+            background-color: #FFFDF9;
+            background-image: linear-gradient(rgba(244, 114, 182, 0.14) 1px, transparent 1px);
+            background-size: 100% 2rem;
+            line-height: 2rem;
+        }
+
+        /* ==========================================
+           PAGE 4: FIREWORKS & TWINKLING STARS
+        ========================================== */
+        #fireworks-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        body.night-mode #fireworks-canvas {
+            pointer-events: auto;
+            cursor: crosshair;
+        }
+        .star-dot {
+            position: absolute;
+            background: #FFFFFF;
+            border-radius: 50%;
+            animation: twinkle var(--dur, 3s) ease-in-out infinite;
+        }
+        .glow-title {
+            text-shadow: 0 0 24px rgba(244, 114, 182, 0.55), 0 0 48px rgba(255, 240, 229, 0.35);
+            animation: popGlow 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Custom subtle scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(244, 114, 182, 0.45); border-radius: 9999px; }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen relative">
+
+    <!-- Background Floating Hearts & Stars (Pages 1–3) -->
+    <div id="floating-decor" class="fixed inset-0 pointer-events-none overflow-hidden z-0 transition-opacity duration-700" aria-hidden="true">
+        <span class="absolute top-14 left-6 text-2xl opacity-55 animate-float-slow">☁️</span>
+        <span class="absolute top-28 right-8 text-xl opacity-60 animate-float-reverse">✨</span>
+        <span class="absolute top-1/2 left-5 text-xl opacity-50 animate-float-reverse">💕</span>
+        <span class="absolute bottom-24 right-8 text-2xl opacity-55 animate-float-slow">🌸</span>
+        <span class="absolute bottom-14 left-12 text-xl opacity-50 animate-float-slow">⭐</span>
+        <span class="absolute top-2/3 right-1/4 text-lg opacity-45 animate-float-reverse">🎀</span>
+    </div>
+
+    <!-- Twinkling Stars Container (Page 4) -->
+    <div id="stars-layer" class="fixed inset-0 pointer-events-none overflow-hidden z-0 opacity-0 transition-opacity duration-1000" aria-hidden="true"></div>
+
+    <!-- Fireworks Canvas (Page 4) -->
+    <canvas id="fireworks-canvas"></canvas>
+
+    <!-- ==========================================
+         TOP PROGRESS BAR (WIZARD INDICATOR)
+    =========================================== -->
+    <header class="sticky top-4 z-30 w-full max-w-lg mx-auto px-4">
+        <div id="progress-pill" class="glass-card rounded-full px-5 py-2.5 flex items-center justify-between transition-all duration-500">
+            <span id="step-count" class="font-fredoka text-xs font-semibold text-berry-dark whitespace-nowrap">
+                1 / 4
+            </span>
+            <div class="flex items-center gap-2 mx-3">
+                <button onclick="goToStep(1)" class="step-dot w-7 h-2 rounded-full bg-berry-dark transition-all duration-300" aria-label="Beranda"></button>
+                <button onclick="goToStep(2)" class="step-dot w-2 h-2 rounded-full bg-blush transition-all duration-300" aria-label="Galeri"></button>
+                <button onclick="goToStep(3)" class="step-dot w-2 h-2 rounded-full bg-blush transition-all duration-300" aria-label="Surat"></button>
+                <button onclick="goToStep(4)" class="step-dot w-2 h-2 rounded-full bg-blush transition-all duration-300" aria-label="Tahun Baru"></button>
+            </div>
+            <span id="step-name" class="font-fredoka text-xs font-medium text-plum-light whitespace-nowrap">
+                Beranda
+            </span>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN CENTERED CONTAINER
+    =========================================== -->
+    <main class="relative z-10 flex-1 w-full max-w-lg mx-auto px-4 py-6 sm:py-8 flex flex-col justify-center">
+
+        <!-- ======================================
+             PAGE 1: BERANDA
+        ======================================= -->
+        <section id="page-1" class="page-section active">
+            <div class="glass-card rounded-3xl p-6 sm:p-9 text-center">
+                <!-- Cute Animated Icon -->
+                <div class="stagger-1 inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-blush to-peach border-4 border-white shadow-md mb-5 animate-wiggle">
+                    <span class="text-4xl">🧸</span>
+                </div>
+
+                <!-- Badge -->
+                <div class="stagger-1 mb-3">
+                    <span class="inline-block bg-blush/80 text-berry-dark font-fredoka text-xs font-semibold px-4 py-1 rounded-full">
+                        ✨ Spesial Akhir Tahun 2026 ✨
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h1 class="stagger-2 font-fredoka text-3xl sm:text-4xl font-bold text-plum leading-tight mb-3">
+                    Haloo All,<br>
+                    <span class="text-berry-dark">Sebelum 2026 ini akg Berakhir...</span>
+                </h1>
+
+                <p class="stagger-3 text-sm sm:text-base text-plum-light leading-relaxed mb-6">
+                    Bt bikin halaman kecil sh ini par z. Makasih ya su batamang bt di tahun ini 💖
+                </p>
+
+                <!-- Countdown Timer (1 Jan 2027 00:00:00 WIT / UTC+9) -->
+                <div class="stagger-4 mb-7">
+                    <p class="font-fredoka text-[11px] uppercase tracking-wider text-plum-light mb-2.5">
+                        Menuju Tahun Baru 2027 (WIT)
+                    </p>
+                    <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-3">
+                        <div class="bg-white/90 border border-blush rounded-2xl py-2.5 px-1 shadow-sm">
+                            <div id="cd-days" class="font-fredoka text-xl sm:text-2xl font-bold text-berry-dark">00</div>
+                            <div class="text-[10px] sm:text-xs font-semibold text-plum-light">Hari</div>
+                        </div>
+                        <div class="bg-white/90 border border-blush rounded-2xl py-2.5 px-1 shadow-sm">
+                            <div id="cd-hours" class="font-fredoka text-xl sm:text-2xl font-bold text-berry-dark">00</div>
+                            <div class="text-[10px] sm:text-xs font-semibold text-plum-light">Jam</div>
+                        </div>
+                        <div class="bg-white/90 border border-blush rounded-2xl py-2.5 px-1 shadow-sm">
+                            <div id="cd-minutes" class="font-fredoka text-xl sm:text-2xl font-bold text-berry-dark">00</div>
+                            <div class="text-[10px] sm:text-xs font-semibold text-plum-light">Menit</div>
+                        </div>
+                        <div class="bg-white/90 border border-blush rounded-2xl py-2.5 px-1 shadow-sm">
+                            <div id="cd-seconds" class="font-fredoka text-xl sm:text-2xl font-bold text-berry-dark">00</div>
+                            <div class="text-[10px] sm:text-xs font-semibold text-plum-light">Detik</div>
+                        </div>
+                    </div>
+                    <p id="countdown-done" class="hidden font-fredoka text-sm font-bold text-berry-dark bg-blush/70 rounded-full py-2 px-4 mt-2">
+                        🎉 Selamat Tahun Baru 2027! 🎉
+                    </p>
+                </div>
+
+                <!-- Primary Next Button with Shimmer -->
+                <div class="stagger-5">
+                    <button onclick="goToStep(2)" class="btn-shimmer w-full bg-gradient-to-r from-berry to-berry-dark hover:from-berry-dark hover:to-berry text-white font-fredoka font-semibold text-base sm:text-lg py-3.5 px-6 rounded-full shadow-lg shadow-berry/35 transform hover:scale-[1.02] active:scale-95 transition-all cursor-pointer">
+                        Mulai Perjalanan Kita ✨
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================
+             PAGE 2: GALERI KITA (POLAROID STACK)
+        ======================================= -->
+        <section id="page-2" class="page-section">
+            <div class="glass-card rounded-3xl p-5 sm:p-7">
+                <!-- Header -->
+                <div class="text-center mb-4">
+                    <span class="inline-block bg-blush text-berry-dark font-fredoka text-xs font-semibold px-3.5 py-1 rounded-full mb-1.5">
+                        📸 Tumpukan Foto
+                    </span>
+                    <h2 class="font-fredoka text-2xl sm:text-3xl font-bold text-plum">
+                        Foto-foto Manis 2026
+                    </h2>
+                    <p class="text-xs sm:text-sm text-plum-light mt-0.5">
+                        Kalo mau geser, bisa klik foto ato tombol dibawah. bisa lai tambah foto baru kalo mau 💖
+                    </p>
+                </div>
+
+                <!-- Fixed Height Stack Area -->
+                <div id="polaroid-stack" class="stack-stage mb-4">
+                    <!-- Injected via JS -->
+                </div>
+
+                <!-- Stack Controls & Badge -->
+                <div class="flex items-center justify-center gap-2.5 mb-5">
+                    <span id="photo-badge" class="font-fredoka text-xs font-semibold text-berry-dark bg-blush/90 px-3.5 py-1.5 rounded-full">
+                        1 / 4
+                    </span>
+                    <button onclick="slideNextPhoto()" class="bg-white hover:bg-blush/50 text-plum border border-blush font-fredoka text-xs font-semibold px-4 py-1.5 rounded-full shadow-sm active:scale-95 transition-all cursor-pointer">
+                        Geser Foto ➔
+                    </button>
+                    <button onclick="openPhotoModal()" class="bg-peach hover:bg-blush text-plum border border-white font-fredoka text-xs font-semibold px-4 py-1.5 rounded-full shadow-sm active:scale-95 transition-all cursor-pointer">
+                        + Tambah Foto
+                    </button>
+                </div>
+
+                <!-- Wizard Navigation -->
+                <div class="flex items-center justify-between gap-3 pt-3 border-t border-blush/80">
+                    <button onclick="goToStep(1)" class="bg-white hover:bg-blush/40 text-plum border border-blush font-fredoka text-sm font-semibold px-5 py-2.5 rounded-full active:scale-95 transition-all cursor-pointer">
+                        ← Kembali
+                    </button>
+                    <button onclick="goToStep(3)" class="bg-gradient-to-r from-berry to-berry-dark text-white font-fredoka text-sm font-semibold px-6 py-2.5 rounded-full shadow-md shadow-berry/30 active:scale-95 transition-all cursor-pointer">
+                        Lanjut ke Surat →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================
+             PAGE 3: SURAT 2026
+        ======================================= -->
+        <section id="page-3" class="page-section">
+            <div class="glass-card rounded-3xl p-5 sm:p-7">
+                <!-- Header -->
+                <div class="text-center mb-5">
+                    <span class="inline-block bg-blush text-berry-dark font-fredoka text-xs font-semibold px-3.5 py-1 rounded-full mb-1.5">
+                        💌 Pesan dari Hati mohon dibaca
+                    </span>
+                    <h2 class="font-fredoka text-2xl sm:text-3xl font-bold text-plum">
+                        Surat Kecil 2026
+                    </h2>
+                    <p class="text-xs sm:text-sm text-plum-light mt-0.5">
+                        Klik amplop itu par buka pesan sebelum tahun berganti.
+                    </p>
+                </div>
+
+                <!-- Closed 3D Envelope View -->
+                <div id="envelope-view" class="py-6 flex flex-col items-center">
+                    <div class="envelope-scene">
+                        <div id="envelope-box" onclick="openEnvelope()" class="envelope-body">
+                            <div class="envelope-flap"></div>
+                            <div class="envelope-front-pocket"></div>
+                            <!-- Wax Seal Heart -->
+                            <div class="absolute inset-0 flex items-center justify-center z-30 pointer-events-none">
+                                <div class="w-12 h-12 rounded-full bg-white shadow-md border-2 border-blush flex items-center justify-center text-2xl animate-pulse">
+                                    💖
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="font-fredoka text-xs text-berry-dark bg-white/80 px-4 py-1.5 rounded-full mt-4 shadow-sm">
+                        Ketuk amplop untuk membuka ✨
+                    </p>
+                </div>
+
+                <!-- Opened Letter Paper View -->
+                <div id="letter-view" class="hidden">
+                    <div class="lined-paper rounded-2xl border-2 border-blush p-5 shadow-inner relative">
+                        <div class="washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 w-24 h-5 rounded-sm -rotate-1"></div>
+
+                        <!-- Top Bar inside Letter -->
+                        <div class="flex items-center justify-between gap-2 pb-3 mb-2 border-b border-dashed border-berry/40">
+                            <span class="font-caveat text-2xl font-bold text-berry-dark">Untuk Kamu Tersayang,</span>
+                            <div class="flex items-center gap-1.5">
+                                <button id="btn-edit-letter" onclick="toggleEditLetter()" class="bg-blush/90 hover:bg-blush text-plum font-fredoka text-[11px] font-semibold px-3 py-1 rounded-full transition-colors cursor-pointer">
+                                    ✏️ Edit Surat
+                                </button>
+                                <button onclick="closeEnvelope()" class="bg-white hover:bg-peach text-plum-light border border-blush font-fredoka text-[11px] font-semibold px-2.5 py-1 rounded-full transition-colors cursor-pointer">
+                                    Tutup
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Display Text -->
+                        <div id="letter-display" class="font-caveat text-[22px] sm:text-2xl text-plum whitespace-pre-line max-h-64 overflow-y-auto pr-1"></div>
+
+                        <!-- Edit Textarea -->
+                        <div id="letter-editor" class="hidden mt-2">
+                            <textarea id="letter-textarea" rows="7" class="w-full p-3 rounded-xl border-2 border-blush bg-white font-quicksand text-sm text-plum focus:outline-none focus:border-berry resize-none"></textarea>
+                            <div class="flex justify-end mt-2">
+                                <button onclick="saveLetter()" class="bg-berry-dark hover:bg-berry text-white font-fredoka text-xs font-semibold px-5 py-2 rounded-full shadow-sm active:scale-95 transition-all cursor-pointer">
+                                    💾 Simpan Surat
+                                </button>
+                            </div>
+                        </div>
+
+                        <p class="font-caveat text-xl text-berry-dark font-bold text-right mt-3">
+                            — Selalu sayang kamu 🧸💕
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Wizard Navigation -->
+                <div class="flex items-center justify-between gap-3 pt-4 mt-5 border-t border-blush/80">
+                    <button onclick="goToStep(2)" class="bg-white hover:bg-blush/40 text-plum border border-blush font-fredoka text-sm font-semibold px-5 py-2.5 rounded-full active:scale-95 transition-all cursor-pointer">
+                        ← Kembali
+                    </button>
+                    <button onclick="goToStep(4)" class="bg-gradient-to-r from-berry to-berry-dark text-white font-fredoka text-sm font-semibold px-5 py-2.5 rounded-full shadow-md shadow-berry/30 active:scale-95 transition-all cursor-pointer">
+                        Lihat Kejutan Tahun Baru →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================
+             PAGE 4: SELAMAT TAHUN BARU 2027
+        ======================================= -->
+        <section id="page-4" class="page-section">
+            <div class="glass-card-night rounded-3xl p-7 sm:p-10 text-center relative z-20">
+                <div class="inline-flex items-center gap-1.5 bg-white/15 border border-white/25 text-blush font-fredoka text-xs font-semibold px-4 py-1.5 rounded-full mb-5">
+                    <span>🎆</span> Perayaan Malam Tahun Baru <span>✨</span>
+                </div>
+
+                <h2 class="glow-title font-fredoka text-3xl sm:text-5xl font-bold text-white leading-tight mb-3">
+                    Selamat Tahun Baru 2027! 🎉💖
+                </h2>
+
+                <p class="font-caveat text-2xl sm:text-3xl text-peach font-semibold mb-4">
+                    Semoga kita selalu bahagia & bareng terus ya sayang
+                </p>
+
+                <p class="text-xs sm:text-sm text-white/85 leading-relaxed mb-7 max-w-sm mx-auto">
+                    Terima kasih untuk semua tawa dan cerita indah di 2026. Semoga semua mimpi kita di 2027 tercapai satu per satu!
+                    <span class="block text-blush font-semibold mt-2">✨ Sentuh langit di mana saja untuk kembang api ekstra! ✨</span>
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <button onclick="launchBigBurst()" class="btn-shimmer w-full sm:w-auto bg-gradient-to-r from-berry via-[#F9A8D4] to-peach text-plum font-fredoka font-bold text-sm sm:text-base px-7 py-3 rounded-full shadow-lg shadow-berry/40 active:scale-95 transition-all cursor-pointer">
+                        🎇 Ledakkan Kembang Api
+                    </button>
+                    <button onclick="goToStep(1)" class="w-full sm:w-auto bg-white/15 hover:bg-white/25 text-white border border-white/30 font-fredoka font-semibold text-sm px-6 py-3 rounded-full active:scale-95 transition-all cursor-pointer">
+                        ↺ Ulang dari Awal
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         MODAL: TAMBAH FOTO BARU
+    =========================================== -->
+    <div id="photo-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-plum/45 backdrop-blur-sm" onclick="closePhotoModal()">
+        <div class="bg-cream rounded-3xl p-6 w-full max-w-sm border-2 border-blush shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between mb-3">
+                <h3 class="font-fredoka text-lg font-bold text-plum">Tambah Foto Baru 📸</h3>
+                <button onclick="closePhotoModal()" class="w-8 h-8 rounded-full bg-blush/60 hover:bg-blush text-plum font-bold text-sm cursor-pointer">✕</button>
+            </div>
+
+            <div class="space-y-3">
+                <label class="block w-full border-2 border-dashed border-berry/50 hover:border-berry bg-blush/30 rounded-2xl p-4 text-center cursor-pointer transition-colors">
+                    <span id="upload-label" class="font-fredoka text-xs text-berry-dark">📁 Pilih Foto dari HP / Laptop</span>
+                    <img id="upload-preview" class="hidden w-full h-36 object-cover rounded-xl mt-2" alt="Preview">
+                    <input id="photo-file-input" type="file" accept="image/*" class="hidden" onchange="handlePreviewFile(event)">
+                </label>
+
+                <input id="photo-caption-input" type="text" placeholder="Caption singkat (mis: Jalan sore berdua 💕)" class="w-full px-4 py-2.5 rounded-xl border border-blush bg-white text-sm text-plum focus:outline-none focus:border-berry">
+                <input id="photo-date-input" type="text" placeholder="Tanggal (mis: Desember 2026)" class="w-full px-4 py-2.5 rounded-xl border border-blush bg-white text-sm text-plum focus:outline-none focus:border-berry">
+
+                <div class="flex gap-2 pt-2">
+                    <button onclick="closePhotoModal()" class="flex-1 bg-white border border-blush text-plum-light font-fredoka text-sm font-semibold py-2.5 rounded-full cursor-pointer">
+                        Batal
+                    </button>
+                    <button onclick="saveNewPhoto()" class="flex-1 bg-berry-dark hover:bg-berry text-white font-fredoka text-sm font-semibold py-2.5 rounded-full shadow-md cursor-pointer">
+                        Tambahkan ✨
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 -translate-y-2 transition-all duration-300">
+        <div class="bg-plum text-white font-fredoka text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-xl">
+            <span id="toast-msg">Berhasil!</span>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. STATE & INITIAL DATA
+        // ==========================================
+        const stepNames = { 1: 'Beranda', 2: 'Galeri', 3: 'Surat', 4: 'Tahun Baru' };
+        let currentStep = 1;
+        let currentPhotoIndex = 0;
+        let pendingPhotoData = null;
+
+        let photos = [
+            {
+                id: 1,
+                caption: 'Foto lucu dalam kelas ✨',
+                date: 'Desember 2026', // 2026:12:04 16:53:50
+                emoji: '🌸',
+                bg: 'from-[#FFE4EC] via-[#FFF0E5] to-[#FFE8F0]',
+                img: '/image/ph1.jpg'
+            },
+            {
+                id: 2,
+                caption: 'Ikat Tali sepatuuuu, lucuuuuu 🎗️',
+                date: 'November 2026', // 2026:11:19 16:29:22
+                emoji: '🎗️',
+                bg: 'from-[#FFF0E5] via-[#FFFDF9] to-[#FFE4EC]',
+                img: '/image/ph2.jpeg'
+            },
+            {
+                id: 3,
+                caption: 'Foto bayangan pertama 🥰',
+                date: 'Juli 2026', // 2026-07-20 12:50:24
+                emoji: '🧸',
+                bg: 'from-[#FFE4EC] via-[#E9D5FF] to-[#FFF0E5]',
+                img: '/image/ph3.jpeg'
+            },
+            {
+                id: 4,
+                caption: 'Nanti foto kayak gini lai, ayooo 💖',
+                date: 'Desember 2026',
+                emoji: '🎆',
+                bg: 'from-[#FBCFE8] via-[#FFE4EC] to-[#FFF0E5]',
+                img: '/image/ph4.jpg'
+            },
+            {
+                id: 5,
+                caption: 'Hahahah, cieee VC nihhh 💕',
+                date: 'November 2026', // 2026-11-18 08:55:11
+                emoji: '💖',
+                bg: 'from-[#FFE4EC] via-[#FFF0E5] to-[#FFE8F0]',
+                img: '/image/ph5.jpg'
+            },
+            {
+                id: 6,
+                caption: 'lucuu kerja tugas, ehh ada yang foto... 😆',
+                date: 'Desember 2026',
+                emoji: '😆',
+                bg: 'from-[#FFF0E5] via-[#FFE4EC] to-[#FFFDF9]',
+                img: '/image/ph6.jpg'
+            },
+            {
+                id: 7,
+                caption: 'Lucuu, nnti foto di webcam yang baru 🌌',
+                date: 'Desember 2026', // 2026-12-08 16:26:47
+                emoji: '🌌',
+                bg: 'from-[#E9D5FF] via-[#FFF0E5] to-[#FFE4EC]',
+                img: '/image/ph7.jpg'
+            },
+            {
+                id: 8,
+                caption: 'Anjay di atas motor, kapan jaln lai?... 🥹',
+                date: 'April 2026', // 2026-10-22 16:14:50
+                emoji: '🌸',
+                bg: 'from-[#FFFDF9] via-[#FFE4EC] to-[#FFF0E5]',
+                img: '/image/ph8.jpg'
+            }
+        ];
+
+        const defaultLetter = `Hayy All 🥰💖... wah mungkin ini agak lebay sih bt bkin pesan lewat website, cuman ide saja hehhe...bagimana kabar disana? aman? sehat? semoga iyaa yaa, bt mau bilang makasih banyak ee par tahun ini.
+
+Makasih su selalu ada par bt, makasih su selalu bkin bt bahagia, makasih su bikin bt ttwa, makasih su buka tlinga par dengar bt crita, makasih su jadi sandaran par bt mngis, makasih par z waktu yang luangkan dg bt, makasih par z pung tenaga yang su kasih kluar dg bt, pokoknya makasih par samua hal All. Z su bt anggp bt pung rumah All, z biking bt nyamannnnn skali kalo dg z, z bking bt rasa aman. bt dari diam tapi bt percya z par bt ajak bicra, z bking bt banya berubah lebih suka crita par z, z bkin bt lebih smngat karna kabar dari z. skali lai makasih e All🤍🤍
+
+Owh yaa bt tw bt zg luput dari salah, maka dari itu bt mau minta maaf All🥹🥹🙏, iyaa bt jaga bntu orang tapi All itu cumn sekedar bantu, maaf yaa All klo bkin z cemburu, bt zg mau dekat orang lai biar bantu, bt mau bt lakukan sesuatu itu ijin dlo dari z dn z jawaban cumn "iyaa" atau "zg", itu salah satu alasan kanapa bt zg mauuuu skali zg 1 klas dg z, bt mau selalu z ad di smping supya z bisa tahan bt ato klo z malu hati dong z bisa ajak kluar sja. All maaf e selama ini, selama z dg bt, bt bkin z saki hati, bkin z kecewa, bkin z sedih, bkin z marah", bkin z taku, ato lainnya itu bt mintaa maaf dari lubuk hati All🥹🙏 Maaf😞 bt akui bt salah. 
+
+Di tahun 2027 nanti, bt berharap ktong bisa tarus sama" e, jg ad pikiran par ganti bt posisi lai All di z hati itu🥹🥹. jg pernah ada pikiran par suru bt cari orang lain All...bt zg suka, bt cuman mau z sja dn mau slamanya entah ada halangan nanti bt yakin kok ktong bisa bertahan. dn bt zg akan pernah cari yang lain All, bt su tallu nyaman dg z, su tallu cinta mau smpe mati. jadi tetap stay e All, biar bt kurang, biar bt zg mampu, biar bt zg bisa batul" bking z bahagia tapi bt akan usaha itu All🥹🥹😞 kasi bt waktu...tapi kalo memang bt lama bt mintaa maaf e, z boleh kok kalo ad yg lebih dari bt, yang lebih bisa bkin z bahagia. cuman 1 hal All, bt akan selalu sayangg dn cintaa z 🥹🤍. owhh yaa bt mau lai ktong apa" bilang yaa All, komunikasi itu penting, setiap kali ad masalah egonya All plisss🥹🥹🙏..kasi turun e, bt mau kasi selesaikan dengan baik" bt zg suka bkumlawang All, di bt rumah jua bgitu dn bt zg suka bt smpe su bking planning dn su bilang par z kan waktu di air louw, kalo memng terjadi maka bt zg ikut sapa". makanya bt mau baik" memang pasti ada masalah tapii di kontrol e, ini berlaku par ktong 2 kalo mau sama" tarus dn takut kehilangan. owh yaa soal janji jg dekat jeki itu bukn tarus" tapi jg dlo ee, bt zg mau z saki hati lai, bt zg mau liat z manangis karna dia, dn bt zg mau bt cemburu lalu pikir aneh" hal itu terjadi lai😞.
+
+Yahhh apapun itu mungkin ada masi banya cumn su lupa, maaf tallu panjang😅😅. Jang berhenti tersenyum All, jg bosan" kasi kabar lai karna apapun itu dari z akang berharga par bt! 🥰💖 Selamat Tahun Baru ee All, semoga z pung rencana dn rancangan di tahun 2027 bisa tercapai, semoga ktong bisa tarus sama" e, semoga ktong bisa bahagia, semoga ktong bisa saling sayang dn cinta tarus, dn semoga samua hal yang baik menanti di tahun yang baru. Akhir kata dari bt, Bt ABRAHAM MARLON FATBINAN tetap akan selalu sayang dn cinta z ANNA MARIA RAHAYU HITIPEUW. I LOVE YOU ALL SAYANGKU 🥹🤍.`;
+
+        let letterContent = localStorage.getItem('love_letter_2026_v2') || defaultLetter;
+
+        // ==========================================
+        // 2. WIZARD NAVIGATION
+        // ==========================================
+        function goToStep(step) {
+            currentStep = step;
+            document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+            const activeSection = document.getElementById(`page-${step}`);
+            if (activeSection) activeSection.classList.add('active');
+
+            // Update Progress Indicator
+            document.getElementById('step-count').textContent = `${step} / 4`;
+            document.getElementById('step-name').textContent = stepNames[step];
+
+            document.querySelectorAll('.step-dot').forEach((dot, idx) => {
+                const s = idx + 1;
+                if (s === step) {
+                    dot.className = 'step-dot w-7 h-2 rounded-full bg-berry-dark transition-all duration-300';
+                } else if (s < step) {
+                    dot.className = 'step-dot w-2 h-2 rounded-full bg-berry transition-all duration-300';
+                } else {
+                    dot.className = 'step-dot w-2 h-2 rounded-full bg-blush transition-all duration-300';
+                }
+            });
+
+            // Night Mode & Fireworks toggle on Page 4
+            const progPill = document.getElementById('progress-pill');
+            const floatingDecor = document.getElementById('floating-decor');
+            const starsLayer = document.getElementById('stars-layer');
+
+            if (step === 4) {
+                document.body.classList.add('night-mode');
+                floatingDecor.classList.add('opacity-0');
+                starsLayer.classList.remove('opacity-0');
+                progPill.className = 'glass-card-night rounded-full px-5 py-2.5 flex items-center justify-between transition-all duration-500';
+                document.getElementById('step-count').className = 'font-fredoka text-xs font-semibold text-blush whitespace-nowrap';
+                document.getElementById('step-name').className = 'font-fredoka text-xs font-medium text-white/80 whitespace-nowrap';
+                startFireworks();
+            } else {
+                document.body.classList.remove('night-mode');
+                floatingDecor.classList.remove('opacity-0');
+                starsLayer.classList.add('opacity-0');
+                progPill.className = 'glass-card rounded-full px-5 py-2.5 flex items-center justify-between transition-all duration-500';
+                document.getElementById('step-count').className = 'font-fredoka text-xs font-semibold text-berry-dark whitespace-nowrap';
+                document.getElementById('step-name').className = 'font-fredoka text-xs font-medium text-plum-light whitespace-nowrap';
+                stopFireworks();
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ==========================================
+        // 3. COUNTDOWN TO JAN 1, 2027 (WIT / UTC+9)
+        // ==========================================
+        function updateCountdown() {
+            const target = new Date('2027-01-01T00:00:00+09:00').getTime();
+            const now = Date.now();
+            const diff = target - now;
+
+            if (diff <= 0) {
+                document.getElementById('countdown-grid').classList.add('hidden');
+                document.getElementById('countdown-done').classList.remove('hidden');
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-minutes').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cd-seconds').textContent = String(secs).padStart(2, '0');
+        }
+
+        // ==========================================
+        // 4. PAGE 2: POLAROID STACK & ADD MODAL
+        // ==========================================
+        function renderPolaroidStack() {
+            const stage = document.getElementById('polaroid-stack');
+            stage.innerHTML = '';
+
+            const tilts = [0, -3.5, 3, -5];
+            const total = photos.length;
+
+            // Render back-to-front so index 0 is visually on top
+            photos.slice().reverse().forEach((photo, revIdx) => {
+                const realIdx = total - 1 - revIdx;
+                const isTop = realIdx === 0;
+                const depth = Math.min(realIdx, 3);
+                const tilt = tilts[realIdx % tilts.length];
+
+                const card = document.createElement('div');
+                card.className = `stack-card flex flex-col ${isTop ? 'cursor-pointer' : 'pointer-events-none'}`;
+                card.style.zIndex = total - realIdx;
+                card.style.transform = `translateY(${depth * 7}px) scale(${1 - depth * 0.04}) rotate(${tilt}deg)`;
+
+                if (isTop) {
+                    card.onclick = () => slideNextPhoto();
+                }
+
+                const media = photo.img
+                    ? `<img src="${photo.img}" alt="Foto kenangan" class="w-full h-full object-cover">`
+                    : `<div class="w-full h-full bg-gradient-to-br ${photo.bg} flex flex-col items-center justify-center p-4">
+                           <span class="text-6xl mb-3 drop-shadow-sm">${photo.emoji}</span>
+                           <span class="font-fredoka text-[11px] text-plum/60 bg-white/75 px-3 py-1 rounded-full">Ketuk untuk geser</span>
+                       </div>`;
+
+                card.innerHTML = `
+                    <div class="washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 w-20 h-5 rounded-sm -rotate-2 z-10"></div>
+                    <div class="flex-1 rounded-2xl overflow-hidden border border-blush/60 mb-3 bg-blush/30">
+                        ${media}
+                    </div>
+                    <div class="text-center px-1">
+                        <p class="font-caveat text-xl font-bold text-plum leading-snug line-clamp-2">${photo.caption}</p>
+                        <p class="font-fredoka text-[11px] text-berry-dark mt-1">${photo.date}</p>
+                    </div>
+                `;
+                stage.appendChild(card);
+            });
+
+            document.getElementById('photo-badge').textContent = `${(currentPhotoIndex % total) + 1} / ${total}`;
+        }
+
+        function slideNextPhoto() {
+            const stage = document.getElementById('polaroid-stack');
+            const topCard = stage.lastElementChild;
+            if (!topCard) return;
+
+            topCard.classList.add('fly-out');
+            setTimeout(() => {
+                const moved = photos.shift();
+                photos.push(moved);
+                currentPhotoIndex = (currentPhotoIndex + 1) % photos.length;
+                renderPolaroidStack();
+            }, 340);
+        }
+
+        function openPhotoModal() {
+            pendingPhotoData = null;
+            document.getElementById('upload-preview').classList.add('hidden');
+            document.getElementById('upload-label').textContent = '📁 Pilih Foto dari HP / Laptop';
+            document.getElementById('photo-caption-input').value = '';
+            document.getElementById('photo-date-input').value = '';
+            document.getElementById('photo-file-input').value = '';
+
+            const modal = document.getElementById('photo-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePhotoModal() {
+            const modal = document.getElementById('photo-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function handlePreviewFile(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                pendingPhotoData = e.target.result;
+                const img = document.getElementById('upload-preview');
+                img.src = e.target.result;
+                img.classList.remove('hidden');
+                document.getElementById('upload-label').textContent = '✅ Foto siap! Ketuk untuk ganti';
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function saveNewPhoto() {
+            if (!pendingPhotoData) {
+                showToast('Pilih fotonya dulu ya sayang 📸');
+                return;
+            }
+            const caption = document.getElementById('photo-caption-input').value.trim() || 'Kenangan manis kita berdua 💕';
+            const date = document.getElementById('photo-date-input').value.trim() || 'Desember 2026';
+
+            photos.unshift({
+                id: Date.now(),
+                caption,
+                date,
+                emoji: '💖',
+                bg: 'from-[#FFE4EC] to-[#FFF0E5]',
+                img: pendingPhotoData
+            });
+            currentPhotoIndex = 0;
+            renderPolaroidStack();
+            closePhotoModal();
+            showToast('Foto ditambahkan ke paling atas! ✨');
+        }
+
+        // ==========================================
+        // 5. PAGE 3: ENVELOPE & EDITABLE LETTER
+        // ==========================================
+        function openEnvelope() {
+            document.getElementById('envelope-box').classList.add('envelope-open');
+            setTimeout(() => {
+                document.getElementById('envelope-view').classList.add('hidden');
+                document.getElementById('letter-view').classList.remove('hidden');
+                document.getElementById('letter-display').textContent = letterContent;
+            }, 480);
+        }
+
+        function closeEnvelope() {
+            document.getElementById('letter-view').classList.add('hidden');
+            document.getElementById('envelope-view').classList.remove('hidden');
+            document.getElementById('envelope-box').classList.remove('envelope-open');
+        }
+
+        function toggleEditLetter() {
+            const display = document.getElementById('letter-display');
+            const editor = document.getElementById('letter-editor');
+            const btn = document.getElementById('btn-edit-letter');
+
+            if (editor.classList.contains('hidden')) {
+                document.getElementById('letter-textarea').value = letterContent;
+                display.classList.add('hidden');
+                editor.classList.remove('hidden');
+                btn.textContent = 'Batal';
+            } else {
+                display.classList.remove('hidden');
+                editor.classList.add('hidden');
+                btn.textContent = '✏️ Edit Surat';
+            }
+        }
+
+        function saveLetter() {
+            const newText = document.getElementById('letter-textarea').value.trim();
+            if (!newText) return;
+            letterContent = newText;
+            localStorage.setItem('love_letter_2026_v2', letterContent);
+            document.getElementById('letter-display').textContent = letterContent;
+            toggleEditLetter();
+            showToast('Surat berhasil disimpan! 💌');
+        }
+
+        // ==========================================
+        // 6. PAGE 4: STARS & HTML5 CANVAS FIREWORKS
+        // ==========================================
+        function createStars() {
+            const layer = document.getElementById('stars-layer');
+            layer.innerHTML = '';
+            for (let i = 0; i < 65; i++) {
+                const star = document.createElement('div');
+                star.className = 'star-dot';
+                const size = Math.random() * 2.5 + 1;
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                star.style.top = `${Math.random() * 100}%`;
+                star.style.left = `${Math.random() * 100}%`;
+                star.style.setProperty('--dur', `${(Math.random() * 3 + 2).toFixed(1)}s`);
+                star.style.animationDelay = `${(Math.random() * 3).toFixed(1)}s`;
+                layer.appendChild(star);
+            }
+        }
+
+        const canvas = document.getElementById('fireworks-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let fwRunning = false;
+        let fwRaf = null;
+        let fwTimer = null;
+
+        const pastelColors = ['#FFE4EC', '#F472B6', '#FFF0E5', '#FDE68A', '#C4B5FD', '#A7F3D0', '#FBCFE8'];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+
+        function spawnFirework(x, y) {
+            const count = 42;
+            const baseColor = pastelColors[Math.floor(Math.random() * pastelColors.length)];
+            for (let i = 0; i < count; i++) {
+                const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.25;
+                const speed = Math.random() * 4.2 + 1.4;
+                particles.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    alpha: 1,
+                    radius: Math.random() * 2.6 + 1.2,
+                    color: Math.random() > 0.35 ? baseColor : pastelColors[Math.floor(Math.random() * pastelColors.length)],
+                    decay: Math.random() * 0.015 + 0.012
+                });
+            }
+        }
+
+        function launchBigBurst() {
+            for (let i = 0; i < 4; i++) {
+                setTimeout(() => {
+                    spawnFirework(
+                        window.innerWidth * (0.2 + Math.random() * 0.6),
+                        window.innerHeight * (0.15 + Math.random() * 0.45)
+                    );
+                }, i * 220);
+            }
+        }
+
+        function animateFireworks() {
+            if (!fwRunning) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            particles.forEach((p, idx) => {
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += 0.045; // soft gravity
+                p.vx *= 0.985;
+                p.alpha -= p.decay;
+
+                if (p.alpha <= 0) {
+                    particles.splice(idx, 1);
+                    return;
+                }
+                ctx.save();
+                ctx.globalAlpha = p.alpha;
+                ctx.fillStyle = p.color;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            });
+
+            fwRaf = requestAnimationFrame(animateFireworks);
+        }
+
+        function startFireworks() {
+            if (fwRunning) return;
+            fwRunning = true;
+            resizeCanvas();
+            launchBigBurst();
+            animateFireworks();
+            fwTimer = setInterval(() => {
+                spawnFirework(
+                    window.innerWidth * (0.15 + Math.random() * 0.7),
+                    window.innerHeight * (0.15 + Math.random() * 0.45)
+                );
+            }, 1300);
+        }
+
+        function stopFireworks() {
+            fwRunning = false;
+            clearInterval(fwTimer);
+            cancelAnimationFrame(fwRaf);
+            particles = [];
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+
+        canvas.addEventListener('click', (e) => {
+            if (currentStep === 4) spawnFirework(e.clientX, e.clientY);
+        });
+
+        // ==========================================
+        // 7. TOAST HELPER & INIT
+        // ==========================================
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            toast.classList.remove('opacity-0', '-translate-y-2');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', '-translate-y-2');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 2400);
+        }
+
+        window.onload = function() {
+            resizeCanvas();
+            createStars();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            renderPolaroidStack();
+        };
+    </script>
+</body>
+</html>
